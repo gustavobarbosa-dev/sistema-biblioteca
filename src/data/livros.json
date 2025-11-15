@@ -1,0 +1,44 @@
+[
+  {
+    "isbn": "9788535914843",
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "anoPublicacao": 1899,
+    "disponivel": true
+  },
+  {
+    "isbn": "9788573265142",
+    "titulo": "O Cortiço",
+    "autor": "Aluísio Azevedo",
+    "anoPublicacao": 1890,
+    "disponivel": true
+  },
+  {
+    "isbn": "9788501044741",
+    "titulo": "Memórias Póstumas de Brás Cubas",
+    "autor": "Machado de Assis",
+    "anoPublicacao": 1881,
+    "disponivel": true
+  },
+  {
+    "isbn": "9788572327899",
+    "titulo": "Iracema",
+    "autor": "José de Alencar",
+    "anoPublicacao": 1865,
+    "disponivel": true
+  },
+  {
+    "isbn": "9788572327882",
+    "titulo": "O Guarani",
+    "autor": "José de Alencar",
+    "anoPublicacao": 1857,
+    "disponivel": true
+  },
+  {
+    "isbn": "1234567890",
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "anoPublicacao": 1899,
+    "disponivel": true
+  }
+]

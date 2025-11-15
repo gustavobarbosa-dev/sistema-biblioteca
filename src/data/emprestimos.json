@@ -1,0 +1,21 @@
+{
+  "proximoId": 3,
+  "emprestimos": [
+    {
+      "id": 1,
+      "membroId": 1,
+      "livroIsbn": "9788535914843",
+      "dataEmprestimo": "2024-11-20T10:00:00.000Z",
+      "dataDevolucao": null,
+      "devolvido": false
+    },
+    {
+      "id": 2,
+      "membroId": 2,
+      "livroIsbn": "9788573265142",
+      "dataEmprestimo": "2024-11-18T14:30:00.000Z",
+      "dataDevolucao": null,
+      "devolvido": false
+    }
+  ]
+}
